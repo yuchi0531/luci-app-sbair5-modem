@@ -1,0 +1,5 @@
+#!/bin/sh
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 soralis0912
+
+exec /usr/sbin/sbair5-modem rpcd "$@"

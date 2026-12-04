@@ -1,0 +1,42 @@
+{
+	"luci-app-sbair5-modem": {
+		"description": "SoftBank Air 5 (OPPO CKB01) の QMI/QRTR モデム情報と eSIM 管理",
+		"read": {
+			"ubus": {
+				"sbair5": [
+					"overview",
+					"qrtr_list",
+					"esim_status",
+					"esim_list",
+					"esim_download_status",
+					"simlock_get",
+					"apn_status",
+					"modem_reset_status",
+					"sms_status",
+					"sms_list",
+					"sms_sims",
+					"sms_messages"
+				]
+			}
+		},
+		"write": {
+			"ubus": {
+				"sbair5": [
+					"esim_enable",
+					"esim_disable",
+					"esim_delete",
+					"esim_nickname",
+					"esim_download",
+					"simlock_unlock",
+					"apn_set",
+					"apn_delete",
+					"apn_apply",
+					"modem_reset",
+					"sms_import",
+					"sms_delete",
+					"sms_purge"
+				]
+			}
+		}
+	}
+}

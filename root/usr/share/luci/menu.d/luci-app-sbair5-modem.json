@@ -1,0 +1,48 @@
+{
+	"admin/sbair5": {
+		"title": "SoftBank Air 5",
+		"order": 40,
+		"action": {
+			"type": "firstchild"
+		},
+		"depends": {
+			"acl": [ "luci-app-sbair5-modem" ]
+		}
+	},
+
+	"admin/sbair5/signal": {
+		"title": "電波状況",
+		"order": 10,
+		"action": {
+			"type": "view",
+			"path": "sbair5/signal"
+		}
+	},
+
+	"admin/sbair5/sim": {
+		"title": "SIM",
+		"order": 20,
+		"action": {
+			"type": "view",
+			"path": "sbair5/sim"
+		}
+	},
+
+	"admin/sbair5/sms": {
+		"title": "SMS",
+		"order": 25,
+		"action": {
+			"type": "view",
+			"path": "sbair5/sms"
+		}
+	},
+
+	"admin/sbair5/device": {
+		"title": "デバイス情報",
+		"order": 30,
+		"action": {
+			"type": "view",
+			"path": "sbair5/device"
+		}
+	}
+}
