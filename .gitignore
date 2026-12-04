@@ -1,2 +1,14 @@
 /out/
 /sbair5-modem
+
+tools/**/efs-arm
+tools/**/efs-arm64
+tools/**/uimdep-arm64
+tools/**/sim-read
+tools/**/portscan
+tools/**/tcpprobe
+tools/**/qrtr-enum-arm64
+tools/**/diag-bridge
+tools/kmod/*.ko
+tools/kmod/*.mod.c
+tools/kmod/*.o
